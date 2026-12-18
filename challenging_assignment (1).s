@@ -1,4 +1,4 @@
-; Coursework of Susan Hadaki k26065107
+; Coursework of Susan Hadaki
 ; Generative AI was used for task 2.2 Hardware Timing
 
 ; These are the ATmega328P register definitions used by the program.
