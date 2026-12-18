@@ -1,4 +1,4 @@
-; Coursework of Susan Hadaki k26065107
+; Coursework of Susan Hadaki
 
 ; These are the ATmega328P register definitions used by the program.
 .equ SREG, 0x3f
